@@ -1,0 +1,40 @@
+.page-title {
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.full {
+  width: 100%;
+}
+
+.reason {
+  max-width: 280px;
+}
+
+.error {
+  color: #b00020;
+}
+
+.empty {
+  margin-top: 16px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.chip {
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.chip.reviewed {
+  background: #e6f4ea;
+  color: #1e7e34;
+}
+
+.chip.pending {
+  background: #fdecea;
+  color: #b00020;
+}

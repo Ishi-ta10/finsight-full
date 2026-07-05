@@ -1,0 +1,37 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  font-weight: 600;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.username {
+  margin-right: 8px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.container {
+  height: calc(100vh - 64px);
+}
+
+.sidenav {
+  width: 240px;
+  padding-top: 8px;
+}
+
+.content {
+  padding: 24px;
+  background: #fafafa;
+}
+
+.active-link {
+  background: rgba(0, 0, 0, 0.06);
+}

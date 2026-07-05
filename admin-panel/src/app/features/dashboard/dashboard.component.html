@@ -1,0 +1,30 @@
+<h1 class="page-title">Dashboard</h1>
+
+@if (loading()) {
+  <mat-progress-spinner mode="indeterminate" diameter="40" />
+} @else if (error()) {
+  <p class="error">{{ error() }}</p>
+} @else if (summary(); as s) {
+  <div class="cards">
+    <mat-card class="stat">
+      <mat-card-content>
+        <div class="stat-label">Total users</div>
+        <div class="stat-value">{{ s.total_users }}</div>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="stat">
+      <mat-card-content>
+        <div class="stat-label">Unreviewed flagged</div>
+        <div class="stat-value">{{ s.total_flagged_unreviewed }}</div>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="stat">
+      <mat-card-content>
+        <div class="stat-label">Volume this month</div>
+        <div class="stat-value">{{ s.transaction_volume_this_month | currency }}</div>
+      </mat-card-content>
+    </mat-card>
+  </div>
+}
